@@ -244,5 +244,5 @@ el("refresh-threads").onclick = () => loadThreads({manual: true});
 el("copy-ishod").onclick = () => copyAddress("ishod");
 el("copy-vtraker").onclick = () => copyAddress("vtraker");
 
-selectTab("threads");
+selectTab(document.body.dataset.tab);
 connectionRequest("profile", {initial: true});

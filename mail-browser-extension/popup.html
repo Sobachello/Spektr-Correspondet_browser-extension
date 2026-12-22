@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <title>Спектр-Корреспондент</title>
 <link rel="stylesheet" href="popup.css">
-<body data-state="loading" data-tab="threads">
+<body data-state="loading" data-tab="addresses">
 <header>
   <span class="logo" aria-hidden="true">С</span>Спектр-Корреспондент
   <a href="https://wiki.yandex.ru/services/servis-spektr-korrespondent/rasshirenie-dlja-jandeks.pochty-spektr-korresponde/"
@@ -25,15 +25,15 @@
     </section>
 
     <nav class="tabs" role="tablist" aria-label="Разделы">
-      <button id="tab-threads" class="tab is-active" type="button" role="tab"
-              data-tab="threads" aria-controls="panel-threads" aria-selected="true">Ветки</button>
-      <button id="tab-addresses" class="tab" type="button" role="tab"
-              data-tab="addresses" aria-controls="panel-addresses" aria-selected="false">Служебные адреса</button>
+      <button id="tab-threads" class="tab" type="button" role="tab"
+              data-tab="threads" aria-controls="panel-threads" aria-selected="false">Ветки</button>
+      <button id="tab-addresses" class="tab is-active" type="button" role="tab"
+              data-tab="addresses" aria-controls="panel-addresses" aria-selected="true">Служебные адреса</button>
     </nav>
 
     <div class="panel-stage">
       <section id="panel-threads" class="panel" role="tabpanel"
-               data-tab="threads" aria-labelledby="tab-threads">
+               data-tab="threads" aria-labelledby="tab-threads" hidden>
         <div class="panel-toolbar">
           <button id="refresh-threads" class="secondary" type="button">Обновить</button>
         </div>

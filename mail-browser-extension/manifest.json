@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Спектр-Корреспондент",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmSqC4W28w8adUVVlQpwJ0IRzhKyDFy8G2v1FGG72ZqdKoj4uKOYxZJdlXGS5pv8POsWGrPLOkXSUbp831gGv/knNc5adKTO6kBNt4Jy6+T4FoMKC90C5EyRVan9fbMvsdk4yhRJ/IvIZ3pxtMF4isvunGrJPfFnLHcdWmHFByLi1rV+Th759g3u+ZxTihc3l/tbiEeAERUoIZLFvS/pDmmL+TlQ598hWDWSoJcQnJvBXuASGg9LkF52dIwsSxcsmaH4YjL5m25zGjedom9GSnKO0JC4zXwkOT2PdEvxTNNclh63mq7AGRiGHV3Gh6mJICMIejngISZ+K+QRD2lQE9wIDAQAB",
   "permissions": [
     "identity",
