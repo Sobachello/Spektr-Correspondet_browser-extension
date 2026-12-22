@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Спектр-Корреспондент",
+  "version": "0.3.2",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmSqC4W28w8adUVVlQpwJ0IRzhKyDFy8G2v1FGG72ZqdKoj4uKOYxZJdlXGS5pv8POsWGrPLOkXSUbp831gGv/knNc5adKTO6kBNt4Jy6+T4FoMKC90C5EyRVan9fbMvsdk4yhRJ/IvIZ3pxtMF4isvunGrJPfFnLHcdWmHFByLi1rV+Th759g3u+ZxTihc3l/tbiEeAERUoIZLFvS/pDmmL+TlQ598hWDWSoJcQnJvBXuASGg9LkF52dIwsSxcsmaH4YjL5m25zGjedom9GSnKO0JC4zXwkOT2PdEvxTNNclh63mq7AGRiGHV3Gh6mJICMIejngISZ+K+QRD2lQE9wIDAQAB",
+  "permissions": [
+    "identity",
+    "storage",
+    "clipboardWrite"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.360.yandex.ru/*"
+      ],
+      "js": [
+        "app.js",
+        "content/yandex_mail.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://d5dc8gp8vt1j4lt11nd3.aqkd4clz.apigw.yandexcloud.net/*"
+  ]
+}

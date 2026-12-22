@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<title>Спектр-Корреспондент</title>
+<link rel="stylesheet" href="popup.css">
+<body data-state="loading" data-tab="threads">
+<header><span class="logo" aria-hidden="true">С</span>Спектр-Корреспондент</header>
+<main>
+  <h1 id="status" role="status">Проверяем подключение…</h1>
+  <p id="note" aria-live="polite"></p>
+
+  <button id="login" type="button" hidden>Войти через Яндекс</button>
+  <button id="retry" type="button" hidden>Проверить ещё раз</button>
+
+  <section id="connected-view" hidden>
+    <section id="profile" aria-label="Профиль">
+      <strong id="fio" hidden></strong>
+      <div id="email"></div>
+      <p id="poll"></p>
+      <p id="poll-error" class="warning" hidden>При проверке почты произошла ошибка.</p>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="Разделы">
+      <button id="tab-threads" class="tab is-active" type="button" role="tab"
+              data-tab="threads" aria-controls="panel-threads" aria-selected="true">Ветки</button>
+      <button id="tab-addresses" class="tab" type="button" role="tab"
+              data-tab="addresses" aria-controls="panel-addresses" aria-selected="false">Служебные адреса</button>
+    </nav>
+
+    <div class="panel-stage">
+      <section id="panel-threads" class="panel" role="tabpanel"
+               data-tab="threads" aria-labelledby="tab-threads">
+        <div class="panel-toolbar">
+          <button id="refresh-threads" class="secondary" type="button">Обновить</button>
+        </div>
+        <p id="threads-status" class="section-status" role="status"></p>
+        <p id="threads-feedback" class="section-feedback success" role="status" aria-live="polite" hidden></p>
+        <ul id="threads-list" class="item-list"></ul>
+      </section>
+
+      <section id="panel-addresses" class="panel" role="tabpanel"
+               data-tab="addresses" aria-labelledby="tab-addresses">
+        <section id="addresses" class="addresses" aria-label="Служебные адреса">
+          <h2>Служебные адреса</h2>
+          <div class="address-row">
+            <span>Скрытая копия исходящего:</span>
+            <div class="address-line">
+              <code id="address-ishod"></code>
+              <button id="copy-ishod" class="secondary copy-address" type="button"
+                      aria-label="Скопировать ishod@spektr-proekt.ru">Копировать</button>
+            </div>
+          </div>
+          <div class="address-row">
+            <span>Служебный адрес входящих:</span>
+            <div class="address-line">
+              <code id="address-vtraker"></code>
+              <button id="copy-vtraker" class="secondary copy-address" type="button"
+                      aria-label="Скопировать vtraker@spektr-proekt.ru">Копировать</button>
+            </div>
+          </div>
+          <p id="copy-status" class="section-status" role="status" aria-live="polite"></p>
+        </section>
+      </section>
+    </div>
+  </section>
+
+  <button id="disconnect" class="danger" type="button" hidden>Отключить интеграцию</button>
+
+  <section id="disconnect-confirm" class="confirm" aria-labelledby="disconnect-confirm-title" hidden>
+    <h2 id="disconnect-confirm-title">Отключить интеграцию?</h2>
+    <p id="disconnect-confirm-text"></p>
+    <div class="confirm-actions">
+      <button id="disconnect-confirm-button" class="danger-solid" type="button">Отключить</button>
+      <button id="disconnect-cancel" class="secondary" type="button">Отмена</button>
+    </div>
+  </section>
+</main>
+
+<details>
+  <summary>Диагностика</summary>
+  <p>ID расширения</p>
+  <code id="extension"></code>
+  <p>Origin окна расширения (CORS)</p>
+  <code id="origin"></code>
+  <p>Адрес возврата после входа</p>
+  <code id="redirect"></code>
+</details>
+<script src="app.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
