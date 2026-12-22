@@ -3,6 +3,7 @@
 body { width: 380px; margin: 0; font: 14px/1.5 system-ui, sans-serif; color: #192f4b; }
 header { display: flex; align-items: center; gap: 10px; padding: 16px 20px; font-weight: 650; }
 header .logo { background: #1854b5; color: white; padding: 4px 10px; border-radius: 9px; }
+header a { margin-left: auto; padding: 4px 0; color: #1854b5; font-size: 13px; text-underline-offset: 3px; }
 main { padding: 4px 20px 20px; overflow-wrap: anywhere; }
 h1 { font-size: 18px; margin: 4px 0 12px; }
 h2 { font-size: 14px; margin: 0 0 8px; }
